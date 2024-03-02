@@ -3,3 +3,5 @@
 [MIROS website](https://www.miros.gov.my/xs/index.php)
 
 [Requirement Specification](https://sheffieldhallam-my.sharepoint.com/:w:/g/personal/cmsmo_hallam_shu_ac_uk/EVra_gN0RhNNlT7vqod9UWMBtrzN5D6-QrwQDMS1nChaCQ?e=LZgXtA)
+
+[MIROS Zoom meeting room](https://shu.zoom.us/j/95372039981)
