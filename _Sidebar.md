@@ -9,3 +9,5 @@ Links to Resources:
 [MIROS Zoom meeting room](https://shu.zoom.us/j/95372039981)
 
 [Consultation questions](https://docs.google.com/document/d/1NakwqqVfq1ckUN6AoTm0QLM07kNtyPI_n8Yf4PbP7xU/edit)
+
+[consultations](https://drive.google.com/file/d/1MZiNplkAtesKkVrQ31Wr4Jp9oWNcOhHO/view?usp=sharing)
