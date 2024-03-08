@@ -9,7 +9,7 @@
 
 [Requirement Specification](https://sheffieldhallam-my.sharepoint.com/:w:/g/personal/cmsmo_hallam_shu_ac_uk/EVra_gN0RhNNlT7vqod9UWMBtrzN5D6-QrwQDMS1nChaCQ?e=LZgXtA)
 
-# Consultations:
+## Consultations:
 
 [MIROS Zoom meeting room](https://shu.zoom.us/j/95372039981)
 
@@ -17,10 +17,9 @@
 
 [Consultations](https://drive.google.com/file/d/1MZiNplkAtesKkVrQ31Wr4Jp9oWNcOhHO/view?usp=sharing)
 
-# Asana To Do:
+## Asana To Do:
 [Asana](https://app.asana.com/0/1206774132928057/1206774186720272)
 
-# 
 ## User stories
 [User stories](https://docs.google.com/document/d/1096WqdEybK-XNFQwUL-hGe4BnZBmO8BovGQIubEwt1w/edit#heading=h.8i421qx533p0)
 
