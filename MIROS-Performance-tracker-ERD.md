@@ -1,0 +1,1 @@
+[Naming conventions](https://chat.openai.com/c/5c1e8358-43ff-472f-bf62-722183922964)
