@@ -1,1 +1,1 @@
-The purpose of the wiki on GitHub is to provide a dedicated space for documentation related to the project hosted on the platform. It allows project maintainers and contributors to collaboratively create and edit pages of content in an organised manner. This can include project documentation, detailed installation instructions, usage examples, coding guidelines, and FAQs. The GitHub wiki serves as an accessible and editable resource for all project stakeholders, facilitating knowledge sharing and collaboration.
+
