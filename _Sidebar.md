@@ -4,25 +4,22 @@
 
 [Meeting Minutes](https://docs.google.com/document/d/1T1ovChuFnpbQUvdSl6S3yWmoKYXqJVxnD0VXYR-l0wY/edit)
 
-## MIROS
-[MIROS website](https://www.miros.gov.my/xs/index.php)
-
-[Requirement Specification](https://sheffieldhallam-my.sharepoint.com/:w:/g/personal/cmsmo_hallam_shu_ac_uk/EVra_gN0RhNNlT7vqod9UWMBtrzN5D6-QrwQDMS1nChaCQ?e=LZgXtA)
-
-## Consultations:
-
 [MIROS Zoom meeting room](https://shu.zoom.us/j/95372039981)
 
 [Consultation questions](https://docs.google.com/document/d/1NakwqqVfq1ckUN6AoTm0QLM07kNtyPI_n8Yf4PbP7xU/edit)
 
 [Consultations](https://drive.google.com/file/d/1MZiNplkAtesKkVrQ31Wr4Jp9oWNcOhHO/view?usp=sharing)
 
+## MIROS
+[MIROS website](https://www.miros.gov.my/xs/index.php)
+
+[Requirement Specification](https://sheffieldhallam-my.sharepoint.com/:w:/g/personal/cmsmo_hallam_shu_ac_uk/EVra_gN0RhNNlT7vqod9UWMBtrzN5D6-QrwQDMS1nChaCQ?e=LZgXtA)
+
 ## Asana To Do:
 [Asana](https://app.asana.com/0/1206774132928057/1206774186720272)
 
 ## User stories
 [User stories](https://docs.google.com/document/d/1096WqdEybK-XNFQwUL-hGe4BnZBmO8BovGQIubEwt1w/edit#heading=h.8i421qx533p0)
-
 
 ## UML Diagrams
 [LUCID ERD](https://lucid.app/lucidchart/248668f5-17ea-40f7-af8c-4e95c941fc6b/edit?viewport_loc=791%2C-1442%2C1137%2C1512%2C0_0&invitationId=inv_2ca0d6ef-6dd5-4392-9f42-6dadc4020bb4)
