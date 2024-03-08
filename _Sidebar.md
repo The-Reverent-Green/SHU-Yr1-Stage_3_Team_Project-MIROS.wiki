@@ -23,4 +23,4 @@
 # UML Diagrams
 [LUCID ERD](https://lucid.app/lucidchart/248668f5-17ea-40f7-af8c-4e95c941fc6b/edit?viewport_loc=791%2C-1442%2C1137%2C1512%2C0_0&invitationId=inv_2ca0d6ef-6dd5-4392-9f42-6dadc4020bb4)
 
-[Use case]()
+[Use case](https://drive.google.com/file/d/1fXnX5HSY4vGWCrOKc28uBxMINut9YFDP/view?usp=sharing)
