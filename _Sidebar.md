@@ -29,3 +29,6 @@
 [Use case](https://drive.google.com/file/d/1fXnX5HSY4vGWCrOKc28uBxMINut9YFDP/view?usp=sharing)
 
 [Lo-Fi Wireframe](https://rp.mockplus.com/team/invitation/Nk5d2x5cS/cfytpzzumv/)
+
+## LSEPI
+[Malaysian equivalent to GDPR](https://duckduckgo.com/?q=malaysian+equivalent+to+gdpr&t=osx&ia=web)
