@@ -35,7 +35,7 @@
 ## LSEPI
 [Malaysian equivalent to GDPR](https://duckduckgo.com/?q=malaysian+equivalent+to+gdpr&t=osx&ia=web)
 
-##Blackboard resources
+## Blackboard resources
 [Software Projects Home Page] (https://shuspace.shu.ac.uk/ultra/courses/_345969_1/cl/outline)
 [Stage 3 Software Project](https://shuspace.shu.ac.uk/ultra/courses/_345969_1/cl/outline)
 [Reflective account resources](https://shuspace.shu.ac.uk/ultra/courses/_345969_1/cl/outline)
